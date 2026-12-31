@@ -1,0 +1,1001 @@
+monthly_spend,number_of_store_visits_per_month,customer_satisfaction_score,number_of_complaints,membership_tier,discount_usage_rate,customer_churn
+142.01,0.603,4.1,4.27,VIP,0.275,Not Churned
+204.68,3.33,4.87,0.459,Basic,0.0535,Churned
+66.72,1.34,4.7,0.814,VIP,0.262,Not Churned
+132.49,0.737,3.73,2.84,Basic,0.327,Not Churned
+113.23,0.888,3.78,1.44,VIP,0.288,Not Churned
+168.74,3.07,4.52,2.27,Basic,0.401,Not Churned
+94.33,0.856,4.43,6.21,Premium,0.548,Not Churned
+153.65,2.97,4.0,2.2,VIP,0.403,Not Churned
+234.67,0.95,4.75,0.757,Basic,0.181,Churned
+185.16,1.04,3.46,2.39,Premium,0.459,Not Churned
+90.68,2.56,4.94,2.05,Premium,0.0519,Not Churned
+151.6,1.23,4.02,0.555,Basic,0.457,Not Churned
+105.14,3.23,4.28,0.514,VIP,0.15,Not Churned
+169.57,2.88,4.49,0.477,Basic,0.309,Not Churned
+279.78,1.05,3.53,0.493,Basic,0.0227,Not Churned
+68.0,2.97,3.53,2.67,Basic,0.324,Not Churned
+91.33,2.03,4.18,12.36,Basic,0.376,Not Churned
+61.73,0.0983,4.43,0.45,VIP,0.209,Not Churned
+248.19,2.39,4.98,0.199,Basic,0.225,Churned
+86.81,1.22,2.65,1.58,Premium,0.414,Not Churned
+96.75,3.71,4.05,0.141,Premium,0.392,Not Churned
+149.65,1.51,4.7,0.982,Basic,0.301,Not Churned
+105.82,1.8,4.21,2.4,Basic,0.334,Not Churned
+105.62,4.3,4.89,1.48,Premium,0.24,Churned
+181.92,3.49,4.38,2.61,Basic,0.12,Not Churned
+61.36,2.01,4.25,1.33,Premium,0.144,Not Churned
+77.78,1.36,4.49,2.05,VIP,0.112,Not Churned
+64.57,1.39,3.56,1.46,Basic,0.472,Not Churned
+79.02,1.21,4.48,0.421,Basic,0.121,Not Churned
+181.03,2.36,4.76,1.66,Premium,0.188,Not Churned
+75.38,0.51,4.85,0.304,VIP,0.287,Not Churned
+230.06,0.481,3.86,3.43,Basic,0.29,Not Churned
+99.07,0.777,2.06,3.51,Premium,0.371,Not Churned
+82.01,1.0,4.57,0.616,VIP,0.128,Not Churned
+94.89,3.46,4.33,2.36,Premium,0.0672,Not Churned
+98.67,1.65,4.66,2.29,Basic,0.537,Not Churned
+202.09,2.88,4.99,1.31,Basic,0.203,Churned
+196.67,0.219,4.69,0.218,Premium,0.264,Not Churned
+73.12,1.48,4.54,1.13,Premium,0.187,Not Churned
+74.09,0.28,4.67,0.436,VIP,0.0437,Not Churned
+152.93,3.8,4.82,0.543,Basic,0.461,Not Churned
+133.63,1.29,4.93,0.342,Basic,0.538,Churned
+64.75,3.45,3.77,1.55,Premium,0.13,Not Churned
+163.73,4.16,4.18,1.72,Basic,0.448,Churned
+69.53,1.01,3.4,0.984,Premium,0.143,Not Churned
+112.51,1.62,4.75,0.398,Basic,0.378,Churned
+80.98,0.848,4.15,2.57,Basic,0.36,Not Churned
+157.91,3.6,4.59,2.14,VIP,0.344,Not Churned
+89.66,1.07,4.85,3.57,Basic,0.324,Not Churned
+121.75,2.57,4.14,2.77,VIP,0.313,Not Churned
+89.67,1.24,3.21,2.41,VIP,0.238,Not Churned
+97.31,1.19,4.46,0.151,Basic,0.333,Not Churned
+127.66,3.16,4.97,0.19,Basic,0.395,Churned
+130.57,2.28,4.55,4.38,Premium,0.253,Not Churned
+93.29,0.687,4.59,0.101,Basic,0.428,Churned
+214.65,2.57,4.8,1.52,Basic,0.367,Not Churned
+117.69,3.86,4.45,1.88,Basic,0.227,Not Churned
+146.16,1.35,4.22,0.283,VIP,0.286,Not Churned
+102.56,2.61,4.72,2.31,Basic,0.202,Not Churned
+123.63,1.9,3.86,2.97,Basic,0.22,Not Churned
+100.54,1.9,4.89,0.773,Basic,0.478,Not Churned
+191.37,1.57,4.19,1.71,Basic,0.375,Not Churned
+75.58,3.27,4.42,0.672,VIP,0.121,Not Churned
+138.62,4.0,4.25,0.0751,Basic,0.304,Churned
+81.92,2.14,4.92,0.0918,VIP,0.114,Not Churned
+64.49,1.61,4.73,0.864,Premium,0.113,Not Churned
+110.65,0.516,3.99,0.3,Premium,0.392,Not Churned
+84.66,1.13,3.99,8.58,VIP,0.0725,Not Churned
+197.42,0.762,4.82,1.74,Basic,0.449,Not Churned
+70.09,0.476,4.81,0.431,Basic,0.354,Not Churned
+86.28,2.14,4.85,0.0162,Basic,0.472,Not Churned
+43.09,0.811,4.43,1.43,VIP,0.147,Not Churned
+72.02,3.56,3.74,2.23,VIP,0.169,Not Churned
+176.89,1.95,4.29,3.16,Basic,0.224,Not Churned
+145.07,1.44,4.61,0.378,Basic,0.485,Not Churned
+120.05,2.3,4.22,0.452,Basic,0.29,Not Churned
+218.2,4.8,4.07,0.394,Basic,0.558,Churned
+349.64,2.46,4.54,0.94,Basic,0.415,Not Churned
+88.19,2.69,4.6,1.82,VIP,0.2,Not Churned
+101.87,0.631,4.69,1.74,VIP,0.164,Not Churned
+149.84,1.68,4.15,1.1,Premium,0.276,Not Churned
+153.99,0.241,3.7,4.42,Basic,0.627,Not Churned
+112.78,1.18,4.45,0.0516,Basic,0.0938,Not Churned
+157.28,0.642,4.79,3.41,Basic,0.0358,Not Churned
+154.63,3.1,4.89,0.502,Premium,0.462,Not Churned
+161.69,2.39,4.91,3.44,Basic,0.518,Churned
+111.49,1.87,4.62,1.45,Basic,0.235,Not Churned
+142.71,0.109,4.86,0.737,Basic,0.239,Not Churned
+84.45,0.515,3.49,3.24,Premium,0.0474,Not Churned
+109.7,1.8,3.58,1.26,Basic,0.152,Not Churned
+115.09,3.02,3.38,1.1,Basic,0.236,Not Churned
+97.81,0.994,3.8,5.11,Basic,0.318,Not Churned
+57.23,2.96,4.43,0.217,Premium,0.328,Not Churned
+91.31,0.336,4.2,0.395,VIP,0.113,Not Churned
+86.16,1.12,4.68,1.64,Premium,0.128,Not Churned
+229.6,1.77,4.67,0.673,Basic,0.138,Churned
+82.28,0.663,4.48,11.51,Premium,0.474,Not Churned
+141.29,4.12,4.94,2.34,Basic,0.528,Not Churned
+129.28,1.54,4.76,0.188,VIP,0.278,Not Churned
+107.26,6.1,4.84,1.25,Basic,0.188,Not Churned
+67.42,0.212,4.05,0.386,Basic,0.258,Not Churned
+103.85,3.82,4.25,1.62,Basic,0.292,Not Churned
+113.37,0.587,4.67,0.124,VIP,0.23,Not Churned
+122.25,2.3,4.78,0.72,Premium,0.149,Not Churned
+102.25,0.673,3.84,0.5,VIP,0.21,Churned
+64.08,4.54,4.66,0.453,Premium,0.0089,Not Churned
+94.45,0.76,3.61,2.59,VIP,0.217,Not Churned
+83.86,1.08,4.25,0.227,VIP,0.199,Not Churned
+122.7,4.15,4.23,0.753,Basic,0.536,Not Churned
+112.74,1.03,2.8,2.39,VIP,0.48,Not Churned
+61.27,0.862,4.05,2.15,Premium,0.231,Not Churned
+92.78,1.02,4.85,0.136,Premium,0.0617,Not Churned
+197.04,2.54,3.89,2.61,Premium,0.481,Not Churned
+269.76,1.99,4.36,4.12,Basic,0.42,Not Churned
+108.38,2.22,4.71,3.44,Basic,0.194,Not Churned
+140.5,2.22,3.55,4.6,Premium,0.363,Not Churned
+70.8,3.26,2.71,4.41,Premium,0.201,Not Churned
+366.19,6.12,4.74,0.812,Basic,0.459,Churned
+178.2,4.46,4.52,0.177,Premium,0.239,Not Churned
+116.92,4.0,4.8,0.935,VIP,0.232,Not Churned
+53.19,1.22,2.68,2.55,VIP,0.0989,Not Churned
+177.57,1.65,3.76,1.85,Basic,0.361,Churned
+128.27,3.27,4.55,2.6,Basic,0.27,Not Churned
+91.12,4.08,4.41,2.37,Premium,0.289,Not Churned
+85.41,2.48,2.55,2.35,VIP,0.134,Not Churned
+116.03,1.91,4.87,2.64,Premium,0.1,Not Churned
+102.2,1.41,3.33,0.924,VIP,0.0891,Not Churned
+131.04,3.52,4.63,4.31,Premium,0.0817,Not Churned
+61.71,2.31,2.77,2.48,Basic,0.211,Not Churned
+109.53,1.61,2.84,1.2,Premium,0.163,Not Churned
+223.29,4.56,4.82,0.98,Basic,0.188,Not Churned
+104.66,1.44,4.9,0.773,Basic,0.411,Not Churned
+59.27,4.73,3.74,1.02,VIP,0.217,Not Churned
+81.74,3.77,4.1,2.6,VIP,0.431,Not Churned
+60.87,2.97,4.63,0.427,VIP,0.0121,Not Churned
+214.9,1.27,5.0,0.0688,Basic,0.142,Not Churned
+95.71,0.478,4.79,2.13,Premium,0.147,Not Churned
+148.54,3.35,4.2,1.41,Basic,0.218,Not Churned
+67.42,1.93,4.26,0.87,VIP,0.274,Not Churned
+87.42,0.466,4.69,2.38,Basic,0.219,Not Churned
+108.26,2.04,4.09,3.27,Basic,0.224,Not Churned
+78.45,3.49,4.88,1.68,Premium,0.458,Not Churned
+67.85,1.2,3.58,8.4,VIP,0.0851,Not Churned
+133.64,0.153,3.82,1.03,Basic,0.425,Not Churned
+102.53,2.75,4.31,0.317,VIP,0.17,Not Churned
+70.6,2.99,4.32,1.33,Premium,0.143,Not Churned
+63.91,3.16,3.1,2.13,VIP,0.246,Not Churned
+160.81,2.78,4.38,1.62,Premium,0.449,Churned
+96.96,3.33,4.16,4.0,Premium,0.588,Not Churned
+87.68,0.928,4.49,0.683,VIP,0.217,Not Churned
+132.78,1.81,4.15,3.5,Basic,0.339,Not Churned
+96.58,0.89,2.8,2.7,VIP,0.15,Not Churned
+108.38,1.55,4.79,2.77,Basic,0.162,Not Churned
+202.85,1.76,4.29,0.307,VIP,0.511,Not Churned
+104.1,0.725,5.0,0.0587,Premium,0.174,Churned
+162.68,1.92,4.56,1.59,Premium,0.306,Not Churned
+98.58,2.3,4.46,0.989,Premium,0.0453,Not Churned
+121.72,0.268,4.64,0.285,Basic,0.347,Not Churned
+86.91,3.02,4.9,0.421,VIP,0.147,Not Churned
+84.34,0.977,4.26,2.42,VIP,0.0898,Not Churned
+198.55,3.15,4.94,4.51,Basic,0.353,Not Churned
+167.47,2.48,4.64,0.416,Premium,0.104,Not Churned
+134.85,1.09,4.24,7.96,Basic,0.489,Not Churned
+73.22,1.22,4.33,3.05,Premium,0.0834,Not Churned
+149.39,0.644,4.56,6.05,Basic,0.727,Not Churned
+72.25,1.14,4.99,0.117,Premium,0.127,Not Churned
+128.96,2.06,4.62,2.4,VIP,0.269,Not Churned
+105.51,1.91,4.13,1.72,VIP,0.199,Not Churned
+63.79,0.87,3.99,2.0,VIP,0.0738,Not Churned
+85.56,1.61,4.64,0.817,Basic,0.0811,Not Churned
+133.98,4.35,4.56,0.459,Basic,0.333,Not Churned
+111.4,0.832,4.14,0.528,Premium,0.251,Not Churned
+86.06,0.805,4.73,0.531,Premium,0.568,Churned
+129.87,4.34,4.65,2.97,Basic,0.215,Not Churned
+58.28,5.16,3.37,2.22,VIP,0.3,Not Churned
+137.78,2.47,4.87,2.02,Basic,0.0748,Churned
+97.83,3.74,4.43,2.67,Basic,0.181,Not Churned
+80.28,0.219,3.9,0.645,VIP,0.216,Not Churned
+156.35,1.12,4.56,1.14,Basic,0.256,Not Churned
+139.15,1.1,4.89,0.197,Premium,0.146,Not Churned
+123.31,0.779,4.56,0.847,Premium,0.139,Not Churned
+64.17,3.38,3.73,1.58,Basic,0.251,Not Churned
+138.53,0.375,3.64,1.43,Basic,0.289,Not Churned
+91.6,0.367,2.54,0.176,Premium,0.215,Not Churned
+198.02,2.81,4.5,1.12,Basic,0.333,Churned
+82.04,2.26,4.22,2.93,Basic,0.0692,Not Churned
+129.64,2.22,4.47,1.18,Basic,0.0185,Not Churned
+66.18,1.4,3.99,3.07,Premium,0.0834,Not Churned
+103.31,0.495,4.38,0.126,Premium,0.465,Not Churned
+105.18,0.85,4.86,3.22,Basic,0.178,Not Churned
+214.51,0.752,4.8,3.1,Basic,0.203,Not Churned
+111.74,1.85,4.95,0.369,Basic,0.229,Not Churned
+94.85,0.576,4.64,1.29,Basic,0.234,Not Churned
+142.6,1.12,4.07,0.234,Basic,0.213,Not Churned
+290.12,2.49,3.55,5.12,Basic,0.484,Not Churned
+214.57,2.13,4.96,0.0125,Basic,0.0693,Not Churned
+104.59,0.354,3.11,0.227,Premium,0.237,Not Churned
+106.74,1.2,3.3,0.816,VIP,0.241,Not Churned
+160.51,0.665,4.94,0.455,Basic,0.44,Not Churned
+53.34,0.283,4.91,0.0654,Basic,0.157,Not Churned
+270.44,2.34,4.94,0.115,Basic,0.451,Churned
+132.82,3.75,4.79,2.95,Premium,0.26,Not Churned
+94.58,3.04,4.38,2.59,Premium,0.22,Not Churned
+137.43,5.5,3.45,4.67,VIP,0.529,Not Churned
+80.41,1.38,4.71,1.58,VIP,0.488,Not Churned
+71.15,2.94,3.8,0.456,VIP,0.36,Not Churned
+137.76,1.11,3.6,6.26,Basic,0.699,Not Churned
+106.93,2.8,4.94,0.135,Basic,0.128,Not Churned
+140.83,0.842,4.39,0.568,Basic,0.225,Not Churned
+61.23,0.773,3.53,2.6,VIP,0.155,Not Churned
+211.85,3.02,5.0,0.489,Basic,0.351,Churned
+185.39,1.43,4.96,0.0789,VIP,0.248,Churned
+128.62,2.29,4.2,3.37,Basic,0.336,Not Churned
+109.14,0.0538,4.01,0.531,Basic,0.306,Churned
+253.96,7.0,4.91,0.449,Basic,0.842,Not Churned
+54.63,0.224,4.84,0.513,Premium,0.0251,Not Churned
+129.99,2.22,3.88,1.02,Basic,0.393,Not Churned
+112.54,1.18,2.62,2.87,Basic,0.362,Not Churned
+94.44,4.34,4.91,1.1,Premium,0.331,Not Churned
+59.59,2.05,4.12,0.325,Premium,0.251,Not Churned
+319.61,2.66,3.63,2.53,Basic,0.699,Not Churned
+180.3,1.82,4.82,1.08,Basic,0.532,Not Churned
+488.89,2.93,3.99,3.58,Basic,0.703,Churned
+135.21,1.64,3.88,0.498,Premium,0.338,Not Churned
+169.27,3.36,3.17,2.87,Basic,0.605,Not Churned
+141.07,3.29,4.04,1.42,Premium,0.162,Not Churned
+133.16,2.98,4.89,0.221,VIP,0.133,Churned
+156.58,1.86,3.54,3.86,Basic,0.332,Not Churned
+112.48,2.42,4.56,0.733,VIP,0.146,Churned
+112.9,0.794,2.58,1.66,Basic,0.259,Not Churned
+93.26,3.45,4.81,0.683,Basic,0.226,Not Churned
+102.8,4.99,3.79,2.55,Basic,0.347,Not Churned
+155.89,4.07,4.56,0.176,VIP,0.318,Churned
+102.17,4.73,3.43,3.41,Premium,0.471,Not Churned
+133.67,2.93,4.31,5.17,Premium,0.108,Not Churned
+91.07,0.72,3.03,1.65,Basic,0.322,Not Churned
+208.81,2.9,4.2,0.25,Premium,0.308,Not Churned
+69.59,0.963,4.9,2.11,Basic,0.261,Not Churned
+70.61,0.482,4.83,1.98,VIP,0.203,Not Churned
+68.66,2.96,3.66,1.52,Basic,0.745,Not Churned
+79.91,1.63,3.61,0.443,VIP,0.191,Not Churned
+147.08,1.73,3.98,0.867,Basic,0.331,Not Churned
+184.8,0.618,4.87,0.29,Basic,0.228,Churned
+60.93,1.39,2.9,2.6,VIP,0.186,Not Churned
+106.67,4.27,4.81,0.406,Basic,0.351,Not Churned
+114.19,1.79,4.62,0.581,Basic,0.0166,Churned
+132.78,1.49,3.37,1.9,Basic,0.452,Not Churned
+85.39,0.126,3.68,1.47,VIP,0.294,Not Churned
+126.3,1.15,4.08,3.53,Basic,0.318,Not Churned
+150.99,0.847,3.11,4.67,Basic,0.149,Not Churned
+195.95,1.26,4.94,1.11,Basic,0.388,Churned
+45.66,1.48,3.82,0.875,VIP,0.18,Not Churned
+117.4,1.77,3.8,3.01,Premium,0.116,Not Churned
+170.17,6.63,4.34,3.2,Basic,0.544,Not Churned
+140.16,1.3,4.18,1.86,Premium,0.367,Not Churned
+395.09,3.64,4.27,0.886,Basic,0.519,Not Churned
+140.7,1.38,4.51,0.403,Premium,0.445,Churned
+105.79,0.835,2.8,5.5,Basic,0.28,Not Churned
+80.82,0.917,4.03,8.31,Premium,0.0624,Not Churned
+108.67,0.572,4.35,2.61,Premium,0.289,Not Churned
+158.05,1.56,4.54,1.79,Premium,0.511,Not Churned
+63.56,0.252,3.99,1.6,VIP,0.0464,Not Churned
+196.71,3.15,4.95,0.555,Basic,0.0801,Churned
+100.09,5.01,4.08,0.667,Premium,0.256,Not Churned
+96.98,1.84,4.44,7.62,Basic,0.471,Not Churned
+56.04,1.39,4.97,0.0359,VIP,0.0981,Not Churned
+114.2,0.644,4.48,0.665,VIP,0.52,Not Churned
+53.08,6.13,4.82,2.01,VIP,0.191,Not Churned
+67.44,2.41,3.38,7.88,Basic,0.542,Not Churned
+244.39,3.5,4.22,2.07,Basic,0.326,Not Churned
+134.35,1.2,4.55,3.32,Premium,0.426,Not Churned
+132.7,4.03,3.66,4.11,Basic,0.324,Not Churned
+134.0,1.93,4.73,0.272,Premium,0.185,Churned
+90.7,1.14,3.93,4.16,Basic,0.31,Not Churned
+79.46,0.723,4.5,0.489,VIP,0.338,Not Churned
+105.09,2.03,4.09,3.13,Basic,0.524,Not Churned
+166.44,1.09,4.99,0.0874,Basic,0.253,Churned
+77.82,7.04,4.49,1.41,VIP,0.284,Not Churned
+134.39,1.4,4.51,0.43,Premium,0.238,Churned
+81.79,2.74,3.93,2.92,Premium,0.0571,Not Churned
+95.05,2.83,4.08,2.2,Basic,0.247,Not Churned
+58.62,0.987,4.54,0.741,VIP,0.207,Not Churned
+88.54,0.142,3.59,0.162,Basic,0.28,Not Churned
+73.02,1.07,4.99,0.00865,Basic,0.146,Churned
+170.93,0.271,4.33,1.5,Basic,0.352,Not Churned
+134.22,2.13,4.03,0.74,Basic,0.308,Not Churned
+85.55,2.07,3.4,0.518,VIP,0.288,Not Churned
+157.59,4.2,3.49,0.2,Premium,0.227,Churned
+76.97,3.7,3.86,0.49,Basic,0.315,Not Churned
+167.37,1.26,4.91,0.0581,Premium,0.61,Churned
+95.73,1.61,4.73,2.13,Premium,0.0578,Not Churned
+64.1,1.36,4.84,1.08,VIP,0.104,Not Churned
+50.39,2.02,4.18,4.19,Premium,0.0394,Not Churned
+103.01,0.614,4.5,0.608,Premium,0.0415,Churned
+85.01,2.91,4.7,1.13,Basic,0.333,Not Churned
+69.63,1.06,1.6,2.78,VIP,0.27,Not Churned
+81.14,0.54,4.83,2.98,Basic,0.687,Not Churned
+162.15,1.12,4.77,0.282,Premium,0.175,Not Churned
+131.99,2.01,4.96,0.333,Basic,0.225,Not Churned
+165.84,7.35,4.88,0.688,Basic,0.0954,Not Churned
+100.95,0.847,4.91,0.0712,Basic,0.146,Not Churned
+75.06,2.93,4.34,1.53,Basic,0.225,Not Churned
+136.2,1.17,4.84,0.573,Premium,0.0897,Churned
+131.2,1.48,4.26,0.399,Basic,0.352,Not Churned
+96.18,2.02,2.83,1.25,VIP,0.131,Not Churned
+184.52,2.19,4.32,1.49,Basic,0.551,Not Churned
+134.73,3.23,3.94,1.78,Basic,0.255,Not Churned
+47.22,0.735,3.7,1.1,VIP,0.13,Not Churned
+89.25,1.75,4.88,0.0635,Basic,0.348,Not Churned
+84.39,0.106,4.63,0.626,Basic,0.26,Churned
+129.09,1.24,3.72,2.42,Premium,0.343,Not Churned
+71.86,0.13,4.99,0.603,Basic,0.0949,Not Churned
+171.32,3.72,4.94,0.712,Basic,0.0381,Churned
+103.97,2.04,3.99,0.298,Basic,0.807,Not Churned
+112.67,1.71,3.12,4.91,Basic,0.325,Not Churned
+269.32,3.15,3.9,0.604,Basic,0.482,Not Churned
+102.54,1.14,3.7,2.32,VIP,0.107,Not Churned
+146.42,2.87,2.99,2.56,Basic,0.623,Not Churned
+126.16,2.99,4.34,1.82,Basic,0.561,Not Churned
+187.54,1.83,4.4,2.79,Basic,0.145,Not Churned
+85.65,0.829,3.74,2.56,Basic,0.214,Not Churned
+125.49,1.08,4.8,4.8,Basic,0.284,Not Churned
+156.95,0.997,4.81,0.246,Basic,0.286,Churned
+114.91,3.38,4.12,0.797,Premium,0.537,Not Churned
+135.46,1.07,4.89,0.7,Basic,0.388,Churned
+218.98,0.513,4.85,0.0309,Premium,0.212,Churned
+130.58,1.76,4.33,0.591,Basic,0.281,Not Churned
+145.7,3.72,4.96,2.79,Basic,0.328,Not Churned
+87.7,2.73,4.51,4.3,Premium,0.409,Churned
+161.53,3.78,4.22,2.94,Premium,0.124,Not Churned
+194.2,1.99,4.76,3.11,Premium,0.217,Not Churned
+116.42,2.04,3.94,2.33,Basic,0.385,Not Churned
+150.12,5.57,4.7,0.653,Basic,0.198,Not Churned
+142.79,7.01,3.84,2.56,Premium,0.332,Not Churned
+78.79,5.15,4.43,0.652,VIP,0.219,Not Churned
+126.46,1.73,3.81,0.75,Basic,0.25,Not Churned
+143.44,5.68,4.7,2.9,Basic,0.427,Not Churned
+78.83,1.96,4.62,3.74,VIP,0.221,Not Churned
+70.82,0.297,3.22,0.925,Premium,0.177,Churned
+75.23,1.7,3.85,8.48,Premium,0.114,Not Churned
+123.6,1.61,4.35,0.468,Basic,0.34,Not Churned
+138.25,3.37,4.29,2.46,Basic,0.539,Not Churned
+106.5,2.42,3.61,0.928,Premium,0.416,Not Churned
+48.68,0.51,4.42,0.772,Premium,0.263,Not Churned
+232.01,3.26,4.81,5.99,Basic,0.322,Not Churned
+69.09,2.68,4.64,0.299,Basic,0.452,Not Churned
+100.09,2.64,3.72,5.65,Basic,0.108,Not Churned
+90.45,1.78,4.99,0.593,VIP,0.406,Churned
+76.16,1.13,3.5,2.34,Basic,0.0698,Not Churned
+102.78,1.11,2.93,2.9,Premium,0.179,Not Churned
+75.69,0.236,3.56,4.49,Premium,0.255,Not Churned
+74.33,4.58,4.09,2.39,Basic,0.509,Not Churned
+238.97,0.97,4.77,0.173,Basic,0.595,Not Churned
+170.16,2.58,4.28,0.0715,Basic,0.127,Churned
+81.34,2.4,4.94,0.652,Premium,0.142,Not Churned
+86.67,2.86,3.56,1.08,Basic,0.67,Not Churned
+140.37,1.33,4.89,0.0753,Basic,0.324,Not Churned
+218.22,1.03,4.47,0.458,Basic,0.557,Not Churned
+79.49,0.786,4.71,1.05,Basic,0.083,Not Churned
+110.11,0.598,4.88,1.02,Basic,0.11,Not Churned
+90.9,0.431,4.2,1.15,Premium,0.271,Not Churned
+77.3,3.81,4.8,0.612,Premium,0.0389,Not Churned
+205.55,2.66,4.95,0.887,Basic,0.605,Churned
+95.94,0.427,3.36,2.41,Premium,0.556,Not Churned
+51.45,0.802,4.21,1.63,Premium,0.153,Not Churned
+153.64,3.76,3.96,4.14,Premium,0.298,Not Churned
+141.66,2.74,4.05,0.314,Premium,0.255,Not Churned
+68.41,1.27,4.16,0.668,Basic,0.35,Not Churned
+73.55,1.1,4.64,1.17,Basic,0.31,Not Churned
+123.87,4.95,4.65,2.71,Basic,0.335,Not Churned
+110.65,1.01,3.68,0.818,Premium,0.0797,Not Churned
+56.53,0.824,4.81,0.166,Basic,0.226,Not Churned
+132.21,5.69,3.31,3.25,Basic,0.381,Not Churned
+64.28,0.343,2.82,2.05,Premium,0.236,Not Churned
+101.69,2.8,4.01,0.253,Basic,0.324,Not Churned
+60.66,1.85,4.54,3.27,VIP,0.107,Not Churned
+120.97,0.475,4.2,0.622,Basic,0.104,Not Churned
+67.11,2.42,3.31,2.2,Premium,0.559,Not Churned
+189.21,2.74,4.75,2.21,Basic,0.56,Not Churned
+76.67,4.85,4.72,2.26,Basic,0.274,Not Churned
+149.74,3.71,4.67,0.357,Basic,0.312,Churned
+121.96,1.44,4.9,0.0754,Premium,0.341,Not Churned
+65.06,7.72,3.69,2.01,VIP,0.496,Not Churned
+100.72,2.43,4.97,2.21,Basic,0.352,Not Churned
+96.2,1.07,4.6,0.42,VIP,0.336,Not Churned
+84.74,1.51,4.0,3.88,Premium,0.157,Not Churned
+183.61,0.299,4.98,0.354,Basic,0.412,Churned
+65.49,0.524,2.74,3.17,Premium,0.0547,Not Churned
+144.95,1.53,4.5,1.45,Basic,0.286,Not Churned
+145.32,3.5,4.86,1.97,Basic,0.532,Churned
+89.33,3.14,4.85,0.809,VIP,0.161,Not Churned
+71.53,0.672,4.27,1.3,VIP,0.177,Not Churned
+73.69,0.254,4.31,0.797,Basic,0.0806,Not Churned
+127.8,1.75,2.84,0.637,Premium,0.347,Not Churned
+59.05,3.11,4.91,0.946,Premium,0.286,Not Churned
+167.24,1.73,4.76,2.83,Basic,0.388,Not Churned
+172.95,1.28,4.9,0.0191,Premium,0.27,Churned
+172.65,1.3,4.8,2.58,Basic,0.188,Not Churned
+143.56,3.58,4.38,1.41,Basic,0.385,Not Churned
+99.09,2.21,4.96,0.162,Premium,0.38,Not Churned
+179.66,2.12,4.85,0.367,Basic,0.483,Not Churned
+77.17,0.821,4.65,1.37,Basic,0.51,Churned
+119.31,3.59,4.42,1.68,Basic,0.511,Not Churned
+290.15,0.431,4.85,1.25,Basic,0.51,Churned
+139.44,2.16,4.97,1.27,Basic,0.574,Churned
+153.75,3.67,4.02,1.05,VIP,0.493,Not Churned
+80.64,1.67,3.15,2.9,VIP,0.235,Not Churned
+69.65,0.0572,3.79,2.38,Basic,0.224,Not Churned
+121.45,0.86,4.11,2.24,Basic,0.713,Not Churned
+82.56,3.61,3.77,1.95,Premium,0.539,Not Churned
+96.4,1.0,2.87,6.26,Basic,0.263,Not Churned
+143.26,3.36,4.94,0.549,VIP,0.378,Not Churned
+87.62,5.77,4.74,1.13,Basic,0.339,Not Churned
+64.73,0.503,3.78,1.14,Premium,0.123,Not Churned
+111.03,1.98,4.28,2.88,Premium,0.0825,Not Churned
+292.01,1.51,4.81,0.208,Premium,0.23,Not Churned
+69.68,2.29,4.56,0.859,VIP,0.315,Not Churned
+73.76,1.07,4.3,1.96,Premium,0.353,Not Churned
+145.75,2.18,4.53,0.828,Basic,0.0451,Not Churned
+228.25,3.01,3.65,2.1,Basic,0.678,Not Churned
+185.9,1.09,3.83,1.46,Premium,0.515,Not Churned
+126.83,1.47,3.84,6.36,Basic,0.104,Not Churned
+141.62,2.85,3.6,3.42,Basic,0.066,Not Churned
+183.47,1.57,4.03,1.7,Basic,0.296,Not Churned
+73.09,0.962,2.81,0.75,VIP,0.324,Not Churned
+142.32,1.7,3.59,3.43,Basic,0.302,Not Churned
+106.0,2.51,4.38,1.51,Basic,0.229,Not Churned
+182.87,0.628,3.73,3.29,VIP,0.315,Not Churned
+153.33,1.39,4.37,1.5,Basic,0.289,Churned
+121.6,2.01,4.83,2.75,Basic,0.438,Not Churned
+111.93,4.14,4.96,0.426,Basic,0.299,Not Churned
+102.37,1.12,4.65,1.05,Basic,0.29,Churned
+91.79,1.13,4.68,0.018,VIP,0.318,Churned
+185.27,1.8,4.11,5.96,Basic,0.571,Not Churned
+103.07,0.128,3.68,3.93,Premium,0.0686,Not Churned
+79.85,1.13,3.52,4.5,Premium,0.093,Not Churned
+113.25,3.73,4.03,5.42,Basic,0.412,Not Churned
+143.59,1.51,4.23,0.169,Basic,0.347,Churned
+81.24,2.18,3.6,1.58,Basic,0.061,Not Churned
+188.06,1.56,3.45,6.63,Basic,0.392,Not Churned
+187.75,1.14,4.98,0.112,Basic,0.0462,Churned
+110.59,3.0,4.58,3.63,Basic,0.462,Not Churned
+188.1,0.704,3.08,2.75,Basic,0.649,Not Churned
+166.96,2.65,4.54,5.16,Basic,0.551,Churned
+66.95,0.722,3.89,1.03,Premium,0.295,Not Churned
+71.18,1.84,4.22,6.48,Basic,0.509,Not Churned
+99.51,2.26,4.61,0.609,Basic,0.291,Not Churned
+59.18,1.61,3.8,1.03,Basic,0.0509,Not Churned
+88.27,1.82,4.32,1.24,Basic,0.606,Not Churned
+76.88,0.376,4.34,3.77,Basic,0.0872,Not Churned
+52.9,0.288,3.2,0.685,Basic,0.18,Not Churned
+101.52,0.795,4.87,0.00569,Premium,0.295,Not Churned
+76.85,0.414,4.65,0.609,Premium,0.0756,Not Churned
+144.7,2.23,3.7,0.388,Basic,0.428,Not Churned
+142.23,0.861,4.31,1.18,Premium,0.138,Not Churned
+135.51,0.639,4.89,0.717,Premium,0.285,Churned
+57.8,1.74,4.59,0.262,VIP,0.142,Not Churned
+113.8,0.865,4.28,2.26,VIP,0.38,Not Churned
+65.01,4.83,4.43,0.601,Basic,0.051,Not Churned
+92.95,0.405,4.16,0.624,VIP,0.245,Not Churned
+79.67,1.22,4.58,0.852,Basic,0.299,Not Churned
+153.84,0.92,4.42,3.96,Premium,0.426,Churned
+60.04,3.78,2.84,0.132,VIP,0.142,Not Churned
+95.67,1.03,3.56,3.75,Premium,0.167,Not Churned
+70.99,1.84,3.51,0.653,Basic,0.326,Not Churned
+127.02,0.942,4.53,3.6,Basic,0.174,Not Churned
+118.15,1.81,4.73,1.0,Premium,0.299,Not Churned
+49.52,0.994,3.83,0.662,VIP,0.275,Not Churned
+98.81,4.86,3.07,1.76,Premium,0.495,Not Churned
+80.34,2.87,4.3,0.801,Premium,0.379,Not Churned
+141.28,0.602,4.94,0.0252,VIP,0.0259,Not Churned
+73.17,0.493,2.66,4.88,Premium,0.125,Not Churned
+108.66,1.64,4.25,0.236,Premium,0.269,Not Churned
+126.77,1.8,4.3,4.41,Basic,0.243,Not Churned
+95.64,1.47,4.25,6.51,Basic,0.246,Not Churned
+74.54,2.02,4.9,1.51,Basic,0.154,Not Churned
+93.63,3.84,4.74,2.48,Basic,0.238,Not Churned
+168.72,1.65,4.01,1.02,Basic,0.239,Churned
+141.98,0.982,3.22,1.2,Premium,0.359,Not Churned
+63.93,0.371,3.33,2.0,Premium,0.655,Not Churned
+136.94,5.95,4.82,2.36,Basic,0.331,Not Churned
+78.28,0.728,3.89,1.59,Basic,0.0368,Not Churned
+73.85,1.22,4.48,1.32,Basic,0.181,Not Churned
+157.26,6.31,4.29,0.652,Basic,0.405,Not Churned
+175.54,3.19,4.94,0.804,Basic,0.45,Not Churned
+111.93,1.41,3.83,4.57,Premium,0.0913,Not Churned
+136.5,1.17,4.21,0.551,Basic,0.306,Not Churned
+188.52,2.86,3.98,3.28,Basic,0.122,Not Churned
+100.9,0.633,2.24,4.15,Premium,0.227,Not Churned
+106.98,0.702,3.27,0.238,Premium,0.549,Not Churned
+67.43,2.97,4.75,0.308,Premium,0.489,Not Churned
+142.12,1.24,4.58,5.11,Basic,0.336,Not Churned
+115.39,5.6,4.23,3.49,Basic,0.171,Not Churned
+100.28,6.01,4.44,0.674,VIP,0.0957,Not Churned
+98.01,0.247,4.57,0.403,Premium,0.076,Not Churned
+517.6,6.86,4.81,2.24,Basic,0.615,Churned
+151.02,1.97,4.91,0.57,Basic,0.22,Not Churned
+149.35,0.939,4.47,0.571,Basic,0.239,Churned
+108.84,3.4,3.26,3.83,Basic,0.364,Not Churned
+137.61,1.18,4.33,1.07,Premium,0.337,Not Churned
+192.37,1.51,4.67,3.9,Basic,0.58,Not Churned
+63.88,1.53,4.35,0.437,VIP,0.317,Not Churned
+77.4,3.06,3.26,4.21,Premium,0.257,Not Churned
+36.46,1.96,4.84,0.835,VIP,0.155,Not Churned
+99.21,2.52,4.37,2.21,Premium,0.177,Not Churned
+216.25,1.35,4.54,0.516,Basic,0.433,Not Churned
+69.12,4.54,4.03,3.75,VIP,0.229,Not Churned
+96.79,1.31,4.5,0.379,Premium,0.198,Churned
+74.72,1.79,2.25,3.33,Basic,0.151,Not Churned
+136.93,2.47,3.81,1.32,Basic,0.381,Not Churned
+170.46,0.324,4.79,0.152,Basic,0.0115,Churned
+165.7,0.616,4.17,2.32,VIP,0.138,Not Churned
+210.51,1.07,4.61,1.14,Basic,0.282,Not Churned
+84.59,0.83,4.43,0.037,VIP,0.143,Not Churned
+103.29,3.12,4.56,1.76,Basic,0.574,Not Churned
+89.05,0.548,4.29,2.55,Premium,0.174,Not Churned
+82.68,1.88,3.7,2.23,Premium,0.135,Not Churned
+167.71,0.414,3.87,1.62,VIP,0.0349,Not Churned
+112.19,2.29,4.38,0.102,VIP,0.284,Churned
+138.66,1.36,4.7,0.255,Premium,0.215,Churned
+180.2,0.497,4.92,0.447,Basic,0.475,Churned
+193.76,11.21,4.75,0.601,Premium,0.631,Not Churned
+67.65,2.81,3.72,5.25,Premium,0.411,Not Churned
+149.42,4.1,4.77,0.136,Basic,0.429,Not Churned
+104.03,3.65,1.55,2.35,VIP,0.432,Not Churned
+133.75,0.317,3.56,2.87,Premium,0.0926,Not Churned
+96.45,0.833,3.96,0.856,Premium,0.381,Not Churned
+107.42,0.991,3.52,0.37,VIP,0.172,Not Churned
+130.5,0.518,4.45,0.239,Basic,0.433,Not Churned
+90.55,0.554,3.39,0.657,Basic,0.181,Not Churned
+195.7,1.75,3.22,3.89,Basic,0.0705,Not Churned
+61.1,1.81,4.09,1.17,Basic,0.331,Not Churned
+97.06,1.21,2.39,1.29,Basic,0.272,Not Churned
+75.39,0.863,2.9,3.48,VIP,0.315,Not Churned
+75.97,4.15,4.67,0.838,Premium,0.207,Not Churned
+88.59,0.403,4.89,0.404,Basic,0.26,Not Churned
+265.05,0.641,3.55,2.1,Basic,0.35,Churned
+62.76,1.13,2.77,1.34,VIP,0.322,Not Churned
+179.74,2.38,3.78,1.72,Premium,0.655,Churned
+106.81,2.83,4.96,0.242,Basic,0.0458,Not Churned
+101.86,1.4,4.25,1.82,Premium,0.126,Not Churned
+48.8,1.93,4.45,0.671,VIP,0.144,Not Churned
+113.68,1.13,4.97,0.902,Basic,0.205,Churned
+150.14,3.87,4.93,0.0869,Basic,0.338,Churned
+100.4,0.581,4.81,0.141,Basic,0.07,Not Churned
+64.67,2.36,2.77,0.274,Premium,0.186,Not Churned
+93.12,1.31,4.93,1.14,Basic,0.195,Not Churned
+68.95,0.627,4.59,4.51,Premium,0.192,Not Churned
+51.94,0.949,3.16,2.84,Basic,0.242,Not Churned
+332.61,7.75,4.06,0.132,Basic,0.544,Churned
+51.48,0.955,2.87,0.644,VIP,0.138,Not Churned
+93.52,1.67,4.59,1.44,VIP,0.0501,Not Churned
+161.5,1.87,4.97,0.205,Basic,0.492,Churned
+93.94,1.61,4.38,0.645,Basic,0.0854,Not Churned
+223.71,0.186,4.03,0.726,Basic,0.25,Not Churned
+74.15,0.532,3.89,3.39,Premium,0.212,Not Churned
+117.19,4.61,4.25,0.176,Premium,0.451,Not Churned
+82.93,2.02,3.9,4.58,Basic,0.402,Not Churned
+256.83,4.27,3.36,0.27,Basic,0.414,Not Churned
+122.97,1.52,4.82,0.701,Basic,0.178,Not Churned
+87.84,4.85,4.91,1.93,Premium,0.112,Not Churned
+87.37,0.681,4.96,0.0559,Premium,0.519,Not Churned
+237.63,1.45,4.46,1.88,Basic,0.595,Not Churned
+151.74,1.11,3.65,1.84,Premium,0.191,Not Churned
+119.43,0.362,4.39,1.82,VIP,0.243,Not Churned
+89.2,0.774,2.72,1.83,VIP,0.23,Not Churned
+94.18,0.406,4.92,1.75,Premium,0.175,Not Churned
+49.25,4.42,1.95,2.88,VIP,0.223,Not Churned
+103.9,0.668,4.91,0.255,Premium,0.0852,Not Churned
+226.2,0.51,4.36,0.528,Premium,0.549,Not Churned
+78.6,0.296,4.85,0.402,Premium,0.0788,Not Churned
+236.99,3.22,3.2,3.45,Basic,0.263,Not Churned
+93.38,0.603,3.15,3.0,Basic,0.199,Not Churned
+68.19,0.472,4.92,0.339,Basic,0.285,Not Churned
+105.17,1.68,4.95,0.553,Basic,0.441,Churned
+138.47,1.92,4.72,3.95,VIP,0.134,Churned
+115.85,3.24,4.76,5.09,Basic,0.305,Not Churned
+118.19,0.816,4.79,1.4,VIP,0.259,Not Churned
+115.89,1.47,4.8,0.32,Premium,0.192,Not Churned
+49.08,1.45,4.4,3.16,Premium,0.31,Not Churned
+156.45,4.38,4.66,0.869,Basic,0.189,Churned
+92.47,1.96,3.25,0.422,Basic,0.389,Not Churned
+78.7,0.185,4.02,1.33,Premium,0.207,Not Churned
+102.95,1.42,2.68,2.61,Premium,0.605,Not Churned
+85.1,1.2,2.21,7.75,Premium,0.318,Not Churned
+115.07,1.89,4.97,0.335,Basic,0.136,Churned
+187.89,3.97,4.8,2.75,Basic,0.129,Not Churned
+72.83,1.68,3.71,0.805,Basic,0.525,Not Churned
+172.95,2.77,3.12,3.48,Premium,0.323,Not Churned
+105.25,1.91,4.69,0.419,Basic,0.0571,Churned
+122.56,2.42,4.17,6.18,VIP,0.256,Not Churned
+101.77,0.553,3.58,1.77,Premium,0.181,Not Churned
+243.19,2.27,4.62,0.431,Premium,0.122,Churned
+81.38,1.24,2.8,2.38,Premium,0.464,Not Churned
+165.24,5.38,4.29,0.493,Basic,0.773,Not Churned
+69.22,0.532,3.76,2.05,Premium,0.198,Not Churned
+162.47,1.16,4.84,1.29,Basic,0.318,Churned
+85.84,1.63,4.17,3.09,VIP,0.288,Not Churned
+110.93,1.67,4.52,0.0764,VIP,0.291,Not Churned
+91.17,2.16,3.98,0.0282,VIP,0.513,Not Churned
+83.32,0.569,3.49,1.7,VIP,0.137,Not Churned
+102.46,0.151,4.22,3.43,VIP,0.19,Not Churned
+148.52,0.516,4.17,6.85,Basic,0.415,Not Churned
+176.15,1.79,4.62,0.794,Premium,0.37,Not Churned
+148.89,1.76,4.58,0.568,Basic,0.204,Not Churned
+73.32,1.66,4.65,0.418,VIP,0.0226,Churned
+112.09,0.284,4.76,2.02,Premium,0.347,Not Churned
+155.13,0.325,4.98,0.106,Basic,0.0502,Churned
+49.68,1.97,3.64,3.86,Premium,0.143,Not Churned
+83.32,1.51,4.35,1.83,Premium,0.12,Not Churned
+159.6,2.28,4.29,0.558,Basic,0.31,Not Churned
+46.11,1.28,3.7,4.33,VIP,0.143,Not Churned
+160.64,0.85,3.52,1.08,Basic,0.42,Not Churned
+107.67,3.68,3.9,0.667,Basic,0.55,Not Churned
+93.78,0.888,4.44,6.2,Basic,0.372,Not Churned
+141.22,3.24,4.01,1.08,Basic,0.438,Not Churned
+255.61,2.17,4.78,0.852,Basic,0.243,Not Churned
+393.67,4.26,4.78,1.56,Premium,0.13,Not Churned
+101.35,4.63,3.92,0.138,Premium,0.291,Not Churned
+81.86,2.32,4.69,1.9,Basic,0.327,Not Churned
+116.35,2.67,3.52,1.43,VIP,0.455,Not Churned
+121.2,2.22,4.06,0.343,Premium,0.14,Not Churned
+138.18,0.291,4.59,2.07,Basic,0.422,Not Churned
+52.59,0.394,3.01,5.75,Premium,0.0876,Not Churned
+127.58,0.809,4.71,1.3,VIP,0.135,Not Churned
+353.72,6.52,4.26,2.02,Basic,0.773,Not Churned
+192.73,0.411,4.79,0.985,Basic,0.159,Not Churned
+138.42,5.57,3.86,5.15,Basic,0.596,Not Churned
+71.06,0.939,4.52,0.251,Premium,0.505,Not Churned
+96.84,1.08,4.5,1.94,Basic,0.138,Not Churned
+116.9,1.9,4.58,1.09,Basic,0.0848,Not Churned
+79.41,1.2,3.54,1.82,Basic,0.15,Not Churned
+96.58,1.24,3.59,0.862,Basic,0.102,Not Churned
+66.78,1.96,4.45,2.92,Basic,0.443,Not Churned
+118.48,1.49,4.66,2.52,Premium,0.247,Not Churned
+118.6,1.21,4.86,2.5,VIP,0.161,Not Churned
+127.22,2.29,3.91,3.3,VIP,0.24,Not Churned
+124.25,4.47,3.89,0.891,Premium,0.645,Not Churned
+81.81,3.11,4.05,9.55,Basic,0.309,Not Churned
+186.88,4.73,4.17,0.577,Basic,0.389,Not Churned
+163.22,1.08,4.41,3.93,Premium,0.169,Not Churned
+119.93,1.56,3.86,2.63,Premium,0.267,Not Churned
+118.75,1.56,4.44,4.01,Basic,0.25,Not Churned
+168.4,1.98,4.48,3.93,Premium,0.342,Not Churned
+206.14,1.91,3.81,1.71,Premium,0.116,Not Churned
+100.57,1.1,4.31,0.376,Basic,0.284,Not Churned
+127.23,2.75,3.97,3.84,Basic,0.425,Not Churned
+70.9,0.83,3.69,0.124,Premium,0.0963,Not Churned
+67.45,2.84,4.23,0.33,Premium,0.0794,Not Churned
+70.22,0.822,4.03,1.45,Premium,0.311,Not Churned
+142.83,1.42,4.44,1.19,Basic,0.438,Not Churned
+188.52,2.19,4.71,0.559,Basic,0.403,Not Churned
+165.93,4.67,4.65,0.163,Premium,0.422,Churned
+50.89,1.73,4.31,1.37,VIP,0.0595,Not Churned
+172.25,2.28,4.94,0.264,Basic,0.284,Churned
+113.03,0.805,3.21,1.26,Premium,0.13,Not Churned
+123.78,1.02,2.66,1.8,Basic,0.153,Not Churned
+103.31,0.474,4.6,3.49,VIP,0.0248,Not Churned
+178.37,3.78,4.64,2.24,Premium,0.433,Not Churned
+184.15,1.32,2.94,0.186,Premium,0.173,Not Churned
+111.24,1.13,4.69,3.08,Premium,0.0679,Churned
+112.78,4.14,2.59,3.12,Basic,0.152,Not Churned
+62.07,1.21,3.99,1.42,Premium,0.0602,Not Churned
+103.13,3.04,4.93,0.776,Premium,0.0962,Churned
+62.85,1.29,4.6,2.11,VIP,0.233,Not Churned
+81.71,0.533,3.75,0.747,Premium,0.438,Not Churned
+93.18,0.649,3.33,1.78,Premium,0.157,Not Churned
+96.44,1.55,4.99,1.09,Basic,0.143,Not Churned
+119.7,3.56,4.56,0.516,Basic,0.161,Not Churned
+151.66,3.96,4.85,1.86,Basic,0.124,Churned
+112.04,0.523,4.42,1.22,VIP,0.217,Not Churned
+74.66,2.48,4.42,2.65,VIP,0.241,Not Churned
+86.7,0.848,4.09,1.64,Premium,0.304,Churned
+157.91,0.707,4.64,4.81,Premium,0.155,Not Churned
+95.49,0.412,2.17,1.42,VIP,0.373,Not Churned
+108.13,4.36,4.77,3.41,Basic,0.401,Not Churned
+112.79,3.7,3.07,9.27,Premium,0.479,Not Churned
+95.65,2.91,3.06,0.328,Premium,0.353,Not Churned
+90.35,5.37,4.6,0.1,Basic,0.387,Not Churned
+51.16,1.64,3.69,1.49,VIP,0.232,Not Churned
+258.54,1.64,4.87,2.51,Basic,0.301,Not Churned
+132.13,1.5,4.79,0.966,Premium,0.359,Not Churned
+97.54,1.3,3.96,3.67,Basic,0.175,Not Churned
+202.71,0.912,4.94,1.52,Basic,0.389,Not Churned
+132.56,1.72,4.98,2.83,Basic,0.283,Not Churned
+87.65,0.841,3.01,1.13,VIP,0.635,Not Churned
+165.35,4.03,4.2,1.18,Basic,0.217,Churned
+436.48,1.21,4.88,0.312,Basic,0.0377,Churned
+137.27,2.29,3.95,4.94,Premium,0.261,Not Churned
+87.43,0.603,4.92,0.158,Premium,0.0505,Churned
+135.44,0.993,2.93,5.45,VIP,0.0643,Not Churned
+206.53,0.772,4.83,0.084,Basic,0.612,Not Churned
+53.08,1.07,4.21,1.58,Basic,0.293,Not Churned
+178.17,0.933,4.24,3.21,VIP,0.139,Not Churned
+165.44,1.39,4.21,1.23,Basic,0.614,Not Churned
+125.38,1.65,4.94,0.606,Basic,0.031,Churned
+74.53,3.09,2.86,1.18,Premium,0.247,Not Churned
+127.19,3.49,4.58,0.999,Basic,0.194,Churned
+212.0,5.71,4.92,0.00302,Basic,0.352,Churned
+118.55,2.34,3.42,1.68,Basic,0.26,Not Churned
+217.52,1.77,4.81,2.32,Basic,0.203,Churned
+269.38,3.04,4.75,0.385,Basic,0.377,Not Churned
+169.17,2.85,4.69,4.01,Basic,0.713,Not Churned
+195.71,1.82,4.96,3.84,Basic,0.0656,Churned
+66.38,0.721,3.11,6.28,VIP,0.513,Not Churned
+170.84,0.414,4.1,0.766,VIP,0.361,Not Churned
+66.62,1.42,4.26,0.142,Premium,0.0632,Not Churned
+108.88,1.25,3.86,1.31,VIP,0.319,Not Churned
+49.79,1.56,4.04,3.74,VIP,0.0755,Not Churned
+123.47,4.77,3.35,4.8,Basic,0.505,Not Churned
+98.24,1.97,2.41,2.89,Basic,0.224,Not Churned
+195.45,1.81,4.58,0.157,Premium,0.424,Not Churned
+112.53,1.78,3.92,0.889,Basic,0.454,Not Churned
+127.06,4.19,4.44,1.36,VIP,0.239,Not Churned
+160.65,1.83,4.36,0.0799,Basic,0.287,Not Churned
+170.9,0.795,4.91,0.488,Basic,0.651,Not Churned
+153.74,0.842,4.67,1.44,Basic,0.481,Churned
+122.59,0.733,3.93,5.09,VIP,0.159,Not Churned
+104.52,2.65,4.7,0.16,Premium,0.465,Churned
+110.25,2.36,4.95,0.582,Basic,0.245,Churned
+135.04,2.1,2.6,3.89,Basic,0.253,Not Churned
+121.87,2.4,4.77,0.488,Basic,0.256,Not Churned
+97.87,2.38,4.5,1.05,Basic,0.193,Not Churned
+86.59,2.27,3.89,4.08,Basic,0.0302,Not Churned
+138.05,2.04,4.7,0.4,VIP,0.163,Not Churned
+88.31,1.88,3.68,1.77,VIP,0.285,Not Churned
+209.64,0.521,4.43,2.85,Premium,0.362,Not Churned
+279.41,0.414,4.81,0.088,Premium,0.516,Not Churned
+98.19,0.534,2.94,0.233,Basic,0.154,Not Churned
+152.47,1.0,4.79,2.03,VIP,0.247,Not Churned
+149.6,2.2,4.29,0.251,Basic,0.133,Not Churned
+68.07,2.47,4.89,0.464,VIP,0.262,Not Churned
+148.94,3.67,4.79,0.04,Premium,0.413,Churned
+87.41,2.22,4.96,0.48,VIP,0.0668,Not Churned
+171.99,5.52,4.27,5.51,Basic,0.0412,Not Churned
+126.96,4.87,3.97,0.559,Basic,0.341,Not Churned
+91.06,2.13,3.82,1.79,Premium,0.133,Not Churned
+243.37,6.85,4.82,1.53,Basic,0.488,Not Churned
+69.18,2.74,4.96,0.388,Basic,0.481,Not Churned
+130.24,3.0,4.81,0.277,Premium,0.325,Not Churned
+105.07,3.24,4.95,0.217,Basic,0.298,Churned
+66.89,2.05,4.79,0.18,Premium,0.325,Churned
+127.13,1.71,4.48,4.95,Premium,0.0555,Churned
+82.09,2.6,3.81,3.77,Basic,0.0462,Not Churned
+197.15,1.14,4.94,0.177,VIP,0.475,Churned
+77.52,2.79,4.21,2.27,Premium,0.488,Not Churned
+131.86,0.47,4.7,0.354,VIP,0.274,Churned
+141.24,2.29,4.57,2.45,Premium,0.167,Not Churned
+74.41,1.71,2.52,3.19,Basic,0.26,Not Churned
+128.76,1.49,2.2,1.79,Basic,0.248,Not Churned
+144.66,0.991,4.72,1.82,Premium,0.344,Not Churned
+82.13,0.931,4.37,1.36,Premium,0.148,Not Churned
+168.54,0.536,4.36,2.52,Basic,0.13,Not Churned
+158.51,1.98,3.96,4.6,Premium,0.135,Not Churned
+155.9,0.659,4.2,0.432,VIP,0.244,Not Churned
+130.69,3.66,4.88,0.0935,Basic,0.381,Not Churned
+106.73,1.45,4.51,1.68,Premium,0.137,Not Churned
+58.65,1.27,4.97,0.116,Basic,0.507,Churned
+189.09,0.934,4.44,3.03,Basic,0.368,Churned
+68.8,1.86,3.46,0.317,VIP,0.243,Not Churned
+169.09,0.898,3.99,0.171,VIP,0.321,Not Churned
+84.9,1.27,2.99,2.66,Basic,0.319,Not Churned
+135.96,3.13,4.15,5.15,Premium,0.564,Not Churned
+140.29,1.4,3.87,2.15,VIP,0.433,Not Churned
+181.73,1.74,4.96,2.39,Basic,0.549,Churned
+116.12,1.77,3.65,1.12,Premium,0.151,Not Churned
+70.67,0.206,3.18,2.32,VIP,0.152,Not Churned
+98.5,1.58,2.67,1.07,Premium,0.245,Not Churned
+116.17,0.66,4.07,1.67,Premium,0.136,Not Churned
+88.46,5.68,2.8,2.45,Premium,0.394,Not Churned
+169.03,2.47,4.39,0.209,Basic,0.279,Not Churned
+95.93,0.977,4.96,0.849,Basic,0.329,Not Churned
+120.76,2.27,4.66,0.656,VIP,0.314,Not Churned
+107.93,1.41,4.28,0.862,Premium,0.156,Not Churned
+94.16,1.55,4.51,0.858,Basic,0.263,Not Churned
+152.81,0.208,4.96,0.973,Premium,0.159,Churned
+108.19,6.81,4.59,0.161,Basic,0.26,Not Churned
+132.77,3.52,4.07,2.95,Basic,0.317,Churned
+177.84,0.624,4.19,0.188,Basic,0.59,Churned
+73.29,3.02,3.75,1.35,Basic,0.313,Not Churned
+137.55,0.696,4.02,1.29,Basic,0.114,Not Churned
+100.09,3.25,4.53,4.12,Basic,0.0649,Not Churned
+120.24,0.77,4.14,2.28,Premium,0.306,Not Churned
+104.88,4.82,3.88,1.31,Premium,0.167,Not Churned
+86.1,0.789,4.44,1.55,Premium,0.313,Not Churned
+95.49,0.542,4.27,1.46,Premium,0.348,Not Churned
+48.02,2.33,3.37,0.0912,Premium,0.0959,Not Churned
+141.77,1.39,4.58,0.219,Basic,0.362,Not Churned
+234.31,0.383,4.75,0.383,Basic,0.601,Churned
+57.09,0.26,4.39,1.44,Premium,0.275,Not Churned
+168.68,2.09,4.52,0.235,Basic,0.186,Not Churned
+53.16,0.489,3.64,2.44,VIP,0.0373,Not Churned
+93.18,1.39,4.93,0.0325,VIP,0.335,Churned
+259.94,1.17,2.73,1.33,Basic,0.313,Not Churned
+61.67,2.98,3.37,1.11,Premium,0.465,Not Churned
+125.16,1.5,4.7,1.75,Basic,0.292,Not Churned
+107.47,8.4,3.43,2.76,Basic,0.596,Not Churned
+103.7,1.08,4.13,6.39,Basic,0.39,Not Churned
+108.56,0.433,3.76,1.29,Basic,0.245,Not Churned
+170.02,2.68,4.56,1.65,VIP,0.141,Not Churned
+49.62,0.452,4.45,1.35,Basic,0.482,Churned
+151.74,3.21,3.51,0.869,Basic,0.473,Not Churned
+90.93,3.17,3.34,2.21,Premium,0.286,Not Churned
+158.87,4.96,2.69,4.03,Basic,0.443,Not Churned
+93.85,0.264,4.84,1.26,Basic,0.101,Not Churned
+91.93,4.29,4.29,4.83,Premium,0.206,Not Churned
+103.8,0.391,4.54,0.929,Basic,0.225,Not Churned
+193.92,4.7,4.2,1.37,Basic,0.504,Not Churned
+85.41,2.4,4.75,2.41,Basic,0.251,Not Churned
+95.53,3.21,3.35,3.45,VIP,0.0896,Not Churned
+158.6,4.21,4.54,1.23,Basic,0.353,Not Churned
+73.9,0.272,3.93,3.27,VIP,0.344,Not Churned
+154.06,1.1,3.77,0.626,Premium,0.4,Not Churned
+178.01,0.775,4.49,0.529,Premium,0.562,Not Churned
+107.6,0.156,4.16,0.0941,VIP,0.141,Not Churned
+71.6,0.884,3.82,0.326,VIP,0.218,Not Churned
+85.12,1.09,4.99,0.151,Premium,0.0557,Churned
+77.29,1.43,4.73,1.1,Basic,0.452,Not Churned
+99.18,0.701,4.56,6.66,VIP,0.024,Not Churned
+135.96,1.6,4.46,2.89,Basic,0.128,Not Churned
+93.64,2.64,3.21,8.41,VIP,0.149,Not Churned
+167.68,2.04,4.72,2.51,Basic,0.358,Not Churned
+77.62,5.17,3.47,1.96,Premium,0.245,Not Churned
+116.1,0.943,4.22,6.54,Basic,0.213,Not Churned
+101.49,2.76,3.32,5.73,Basic,0.378,Not Churned
+103.62,1.0,4.65,0.00918,Basic,0.169,Churned
+95.97,1.45,4.71,0.00504,VIP,0.301,Not Churned
+117.99,2.12,4.81,0.306,Basic,0.236,Not Churned
+137.17,0.509,4.43,0.417,Premium,0.19,Not Churned
+141.37,2.89,4.56,2.02,Basic,0.327,Not Churned
+77.02,3.05,4.58,0.291,Premium,0.328,Not Churned
+125.15,0.577,4.84,0.0169,Premium,0.224,Not Churned
+103.21,1.41,4.62,3.16,Basic,0.461,Not Churned
+142.23,1.72,3.96,1.18,VIP,0.465,Not Churned
+116.58,1.04,4.03,1.51,Basic,0.46,Churned
+97.17,0.804,4.93,0.192,Premium,0.329,Churned
+106.65,0.821,4.49,0.274,VIP,0.00314,Not Churned
+52.62,0.673,3.24,6.24,Basic,0.323,Not Churned
+81.11,1.46,4.33,1.23,Basic,0.114,Not Churned
+77.07,0.507,3.47,1.2,Premium,0.175,Not Churned
+108.63,1.43,3.1,1.57,Basic,0.68,Not Churned
+176.03,3.23,3.49,3.04,Basic,0.421,Not Churned
+74.54,2.28,4.65,0.978,Premium,0.303,Not Churned
+54.53,4.51,4.32,0.423,VIP,0.0156,Not Churned
+120.34,0.373,3.05,1.98,Basic,0.304,Not Churned
+111.13,4.9,4.68,0.55,VIP,0.232,Not Churned
+125.61,0.64,4.9,0.998,Basic,0.267,Not Churned
+88.81,1.56,3.45,1.44,VIP,0.211,Not Churned
+92.44,0.828,4.96,1.08,VIP,0.214,Not Churned
+125.99,1.52,4.11,0.272,Basic,0.149,Not Churned
+142.81,2.35,4.77,1.49,Basic,0.184,Not Churned
+88.36,1.45,4.64,4.65,Premium,0.467,Not Churned
+237.02,2.66,4.62,1.74,Basic,0.288,Churned
+63.58,0.524,2.82,0.632,Basic,0.322,Not Churned
+130.56,5.62,4.99,0.178,Basic,0.3,Not Churned
+203.01,0.604,3.14,2.87,Basic,0.0776,Not Churned
+143.09,1.73,4.67,1.46,Basic,0.271,Churned
+114.2,2.46,4.57,0.283,Premium,0.514,Not Churned
+107.07,2.52,2.92,4.47,Premium,0.402,Not Churned
+158.53,2.72,4.19,0.7,Basic,0.249,Not Churned
+118.59,0.447,4.17,1.31,Basic,0.318,Not Churned
+295.74,1.76,4.15,6.79,Basic,0.0524,Not Churned
+91.6,5.14,4.75,0.0302,Premium,0.35,Churned
+67.91,3.34,2.94,1.54,Premium,0.545,Not Churned
+85.76,2.75,4.99,0.452,Basic,0.41,Not Churned
+117.75,2.16,4.13,2.85,Premium,0.111,Churned
+135.59,1.55,4.36,6.56,Basic,0.279,Not Churned
+94.87,3.09,3.85,4.53,Basic,0.213,Not Churned
+216.61,0.746,4.99,0.454,Basic,0.197,Churned
+141.53,2.08,4.97,0.00652,Basic,0.0741,Churned
+103.92,1.27,2.86,0.868,Premium,0.403,Not Churned
+95.02,1.02,4.83,0.625,Basic,0.237,Not Churned
+103.49,3.49,4.58,3.2,Premium,0.107,Not Churned
+73.6,0.812,4.13,3.49,Basic,0.637,Not Churned
+125.75,2.84,4.64,0.379,Basic,0.372,Churned
+136.34,3.6,4.85,1.39,VIP,0.185,Not Churned
+105.92,1.74,4.8,0.541,Premium,0.0859,Churned
+221.3,7.76,4.56,1.56,Basic,0.567,Not Churned
+70.23,2.57,3.23,1.34,Premium,0.219,Not Churned
+120.29,1.46,4.29,0.262,Basic,0.051,Churned
+217.45,2.14,4.97,0.00835,Basic,0.144,Not Churned
+264.9,5.23,2.84,5.24,Premium,0.375,Not Churned
+114.12,3.99,3.98,1.33,Premium,0.113,Not Churned
+149.83,2.59,2.58,4.91,Basic,0.484,Not Churned
+90.22,1.22,4.45,0.73,Basic,0.172,Not Churned
+107.5,0.848,4.38,0.58,Premium,0.103,Not Churned
+133.31,3.48,4.88,2.38,Basic,0.426,Churned
+99.83,3.0,4.58,2.8,Basic,0.371,Not Churned
+55.29,0.6,3.87,0.615,VIP,0.236,Not Churned
+86.44,1.22,4.96,0.0247,VIP,0.0247,Not Churned
+160.78,3.43,4.9,0.261,Basic,0.495,Churned
+114.54,2.57,3.8,0.627,Basic,0.304,Not Churned
+91.42,6.47,4.75,0.114,VIP,0.492,Not Churned
+78.19,1.33,3.49,5.5,Basic,0.0883,Not Churned
+146.15,3.1,4.54,1.64,Premium,0.458,Churned
+123.67,2.96,3.97,4.07,Basic,0.303,Not Churned
+99.32,4.02,3.32,0.443,Basic,0.384,Not Churned
+69.16,3.58,4.51,0.0994,Premium,0.108,Not Churned
+195.85,6.09,4.58,0.706,Premium,0.571,Not Churned
+140.83,1.43,4.57,0.171,VIP,0.371,Churned
+73.1,1.95,3.24,10.23,Premium,0.298,Not Churned
+296.18,3.33,4.82,2.86,Basic,0.528,Not Churned
+122.14,0.872,4.52,0.676,Basic,0.371,Not Churned
+76.4,0.45,4.8,0.673,Basic,0.11,Churned
+132.96,0.475,3.71,2.32,Premium,0.293,Not Churned
+78.42,1.07,2.75,0.917,Premium,0.163,Not Churned
+54.95,3.39,3.65,4.05,Premium,0.228,Not Churned
+145.5,3.08,4.55,1.86,Premium,0.231,Not Churned
+81.12,0.639,4.05,2.4,Premium,0.393,Not Churned
+95.6,1.4,3.25,2.18,VIP,0.314,Not Churned
+58.98,4.07,3.13,2.46,Premium,0.272,Not Churned
+115.07,0.734,4.48,0.124,VIP,0.155,Not Churned
+75.95,2.58,3.57,3.85,Premium,0.288,Not Churned
+230.73,1.39,4.44,1.21,Basic,0.272,Churned
+62.42,1.54,4.61,0.986,VIP,0.22,Not Churned
+83.05,2.12,4.9,0.863,Basic,0.268,Not Churned
+96.39,1.91,4.36,2.12,Premium,0.328,Not Churned
+85.15,1.91,4.59,0.807,Basic,0.336,Not Churned
+86.14,2.29,3.72,2.47,Basic,0.416,Not Churned
+85.24,1.98,4.52,0.864,Premium,0.368,Not Churned
+132.07,3.75,4.77,1.88,Basic,0.484,Not Churned
+179.06,1.94,2.58,2.32,Basic,0.441,Not Churned
+139.32,1.32,4.11,0.569,Basic,0.0638,Not Churned
+88.03,1.81,4.06,0.573,VIP,0.227,Not Churned
+101.46,0.308,4.27,1.63,VIP,0.411,Not Churned
+83.85,2.68,3.26,1.42,VIP,0.12,Not Churned
+93.49,1.51,4.24,0.764,Basic,0.166,Not Churned
+146.41,2.11,4.88,0.887,Basic,0.348,Not Churned
+162.0,1.85,4.79,0.905,Basic,0.321,Not Churned
+71.7,0.685,3.77,5.26,VIP,0.119,Not Churned
+72.76,0.244,2.29,7.12,Basic,0.113,Not Churned
+108.5,1.02,4.35,8.06,Premium,0.0435,Not Churned
+153.85,2.31,3.07,8.67,Premium,0.384,Not Churned
+168.09,2.25,3.99,1.23,Premium,0.216,Not Churned
+62.12,1.2,3.91,4.33,Premium,0.287,Not Churned
+53.48,1.32,3.2,1.9,Basic,0.358,Not Churned
+88.29,2.44,2.99,1.54,Basic,0.404,Not Churned
+153.94,0.633,4.97,0.179,Basic,0.0918,Not Churned
+54.35,1.82,4.15,0.932,VIP,0.251,Not Churned
+149.45,0.864,4.9,0.473,Premium,0.267,Not Churned
+144.62,1.32,3.72,2.29,Basic,0.156,Not Churned
+97.16,0.871,4.0,2.39,Basic,0.134,Not Churned
+78.26,0.319,3.77,2.74,Premium,0.631,Not Churned
+217.8,7.42,4.5,0.403,VIP,0.333,Not Churned
+163.71,2.35,4.52,0.663,Premium,0.131,Not Churned
+137.81,5.19,3.79,9.87,Premium,0.241,Not Churned
+117.35,1.52,4.94,0.0465,Premium,0.235,Not Churned
+124.33,0.174,4.99,0.166,Premium,0.265,Churned
+146.64,1.01,4.77,1.61,Basic,0.147,Not Churned
+65.03,1.23,4.47,1.35,VIP,0.192,Not Churned
+100.26,3.26,4.24,0.28,Premium,0.107,Not Churned
+48.11,1.67,3.91,3.14,VIP,0.137,Not Churned
+112.24,2.46,4.98,0.186,VIP,0.103,Not Churned
+52.0,0.529,3.9,3.29,Premium,0.411,Not Churned
+81.38,2.68,3.22,11.19,Basic,0.154,Not Churned
+100.69,3.22,3.81,1.41,Premium,0.372,Not Churned
+205.22,1.4,4.96,0.00152,Basic,0.654,Not Churned
+102.37,2.1,3.74,3.01,VIP,0.0625,Not Churned
+110.06,1.39,4.96,3.46,Basic,0.236,Not Churned
+108.69,0.97,3.12,1.66,Basic,0.064,Not Churned
+164.03,0.512,3.4,0.855,Premium,0.339,Not Churned
+89.29,4.15,4.14,2.05,Premium,0.418,Not Churned
+97.71,1.33,3.78,0.742,Premium,0.062,Not Churned
+144.82,0.772,4.56,1.54,Basic,0.46,Not Churned
+224.89,1.27,4.95,4.13,Basic,0.274,Not Churned
+69.2,2.75,4.21,3.31,Premium,0.0987,Not Churned
+84.11,1.04,4.5,1.91,VIP,0.152,Not Churned
+136.27,4.72,3.59,4.33,Basic,0.106,Not Churned
+85.55,1.04,4.16,1.12,Basic,0.255,Not Churned
+118.23,1.0,4.98,1.71,Basic,0.212,Churned
+78.3,0.971,3.86,0.618,VIP,0.178,Not Churned
+65.62,0.398,2.22,2.11,VIP,0.0931,Not Churned
+273.19,2.55,4.92,1.14,Basic,0.382,Not Churned
+133.98,1.44,4.72,0.68,Basic,0.193,Churned
+144.18,2.36,2.98,3.26,Basic,0.239,Not Churned
+113.97,1.13,4.96,0.408,Basic,0.204,Not Churned
+69.99,1.35,4.4,0.814,Basic,0.131,Not Churned
+88.5,1.23,4.5,1.47,Premium,0.176,Not Churned
+63.44,1.3,4.52,1.78,Premium,0.074,Not Churned
+94.48,2.44,3.6,2.63,Basic,0.149,Churned
+133.56,2.32,3.85,3.86,VIP,0.36,Not Churned
+71.58,3.14,4.61,2.45,Basic,0.154,Not Churned
+100.4,0.449,4.69,0.0764,Basic,0.529,Not Churned
+131.89,1.55,4.33,0.545,Basic,0.173,Not Churned
+83.83,0.719,3.41,0.495,Basic,0.204,Not Churned
+92.8,0.828,4.68,0.248,VIP,0.263,Not Churned
+122.58,1.35,4.42,0.725,Basic,0.0987,Not Churned
+236.42,1.97,3.92,2.64,Basic,0.312,Not Churned
+135.93,0.678,4.94,0.37,Premium,0.147,Not Churned
+56.71,2.03,4.57,0.18,Basic,0.164,Not Churned
+111.89,1.24,2.99,2.37,Premium,0.527,Not Churned
+178.19,0.474,4.84,0.584,Premium,0.444,Churned
+111.58,1.03,3.88,0.0274,Basic,0.0296,Churned
+115.11,1.32,4.19,2.98,Basic,0.562,Not Churned
+89.18,2.38,4.54,4.07,VIP,0.23,Not Churned
+68.76,0.565,4.05,2.16,VIP,0.186,Not Churned
+147.1,2.33,4.76,1.24,Basic,0.0296,Churned
+86.09,0.691,4.32,3.97,VIP,0.29,Not Churned
+218.36,0.248,4.56,1.29,Basic,0.262,Not Churned
+110.42,1.04,4.66,2.18,Premium,0.261,Churned
